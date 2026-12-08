@@ -18,6 +18,14 @@ Workers and work-selection strategies connect through replaceable adapters, so t
 
 [Repository](https://github.com/ttbc-dev/taisan) · [v0.3.0 release](https://github.com/ttbc-dev/taisan/releases/tag/v0.3.0) · [Installation guide](https://github.com/ttbc-dev/taisan/blob/main/docs/v0.3-installation.md)
 
+### [rui](https://github.com/ttbc-dev/rui)
+
+An experience graph for software factories. rui turns execution history — findings, the repair attempts that answered them, and the verifications that checked each attempt — into reusable, evidence-backed knowledge.
+
+It ingests execution evidence read-only from producers like taisan into an embedded graph, connecting requirements, findings, repair attempts, and verification results without interfering with the factory itself. Every answer can be traced back to its recorded evidence.
+
+[Repository](https://github.com/ttbc-dev/rui) · [Documentation](https://github.com/ttbc-dev/rui#readme)
+
 ## About the club
 
 Tokyo Tiny Builders Club was started by [@shimpeiws](https://github.com/shimpeiws).
