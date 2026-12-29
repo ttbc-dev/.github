@@ -3,13 +3,15 @@
     {
       "file": "hero.png",
       "role": "Organization profile hero",
-      "width": 1536,
-      "height": 512,
-      "sha256": "8e90db753f840c717eb916d707a25a1ae7bac5e71128fc37c2b1722ae47010ce",
-      "source_encoding": "WebP",
-      "source_sha256": "39fafe3673a7efc2c9246122261a089d4573758056d2406662111cccaf68fdf0",
-      "conversion": "PNG encoding only; decoded RGB pixels and embedded ICC profile preserved.",
-      "generation_prompt": "Original complete prompt unavailable; not reconstructed."
+      "width": 2172,
+      "height": 724,
+      "sha256": "23a0648143145632e13198e073db3b36d2335f73ca45577a8bc1fe1984dd95e7",
+      "source_encoding": "PNG",
+      "source_sha256": "e22ff41fe6aad693002295fd546258500bc7e5a845c8866aa1428cb6bdf5499b",
+      "conversion": "Lossless PNG re-encoding only; decoded RGB pixels preserved. Embedded C2PA metadata omitted from the repository copy.",
+      "generation_prompt": "Original complete prompt unavailable; not reconstructed.",
+      "supersedes_sha256": "8e90db753f840c717eb916d707a25a1ae7bac5e71128fc37c2b1722ae47010ce",
+      "revision_note": "Approved panoramic landscape with three inhabitants: the two creatures from the prior hero and a golden bird. Previous image retained in Git history."
     },
     {
       "file": "avatar.png",

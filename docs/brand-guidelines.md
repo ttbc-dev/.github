@@ -14,7 +14,7 @@ Use the expressive brushwork and atmospheric depth of traditional East Asian lan
 
 The shared landscape uses aged warm ivory paper, muted ochre, straw yellow, dusty terracotta, reddish brown, restrained olive, and warm gray. Distant mountains and mist may retain subtle blue-gray tones. Preserve visible paper fibers, faded pigment, and irregular brush marks. The approved artwork is the color reference; these words are not instructions to recolor it.
 
-Characters retain their own palettes. In the current landscape, the creature on the left has warm ivory and reddish-brown fur; the creature on the right has silver-white and slate-blue fur. Keep that distinction rather than applying a uniform tint.
+Characters retain their own palettes. In the current landscape, the creature on the left has warm ivory and reddish-brown fur; the bird near the centre has straw-yellow and ochre feathers; the creature on the right has silver-white and slate-blue fur. Keep that distinction rather than applying a uniform tint.
 
 ## Creatures and handmade objects
 
@@ -30,17 +30,17 @@ Use understated, narrow, hand-painted uppercase Roman lettering: `TOKYO TINY` on
 
 Add a new inhabitant when a new public project joins the club. Start from the current approved hero and preserve existing characters, positions, landmarks, handmade objects, and the overall composition. Make additions locally, using available space and matching the scale, brushwork, paper, and atmosphere. Keep the 3:1 composition useful at profile width. Review each extension before replacing the current hero.
 
-Archive the prior approved image and its provenance before replacing it. Record the actual prompt, exact reference assets, available generation metadata, and the approved change. Do not label a reconstructed prompt as an original.
+Record the prior approved image checksum and its provenance in `assets/manifest.json` before replacing it; Git history retains the prior image. Record the actual prompt, exact reference assets, available generation metadata, and the approved change. Do not label a reconstructed prompt as an original.
 
 ## Approved assets
 
-- `assets/hero.png` is the approved organization landscape, at 1536 × 512 pixels.
+- `assets/hero.png` is the approved organization landscape, at 2172 × 724 pixels.
 - `assets/avatar.png` is the approved club emblem, at 1536 × 1536 pixels.
 - `assets/manifest.json` records their checksums and encoding provenance.
 
 Use the supplied artwork without regeneration, recoloring, retouching, stretching, or rearrangement. Proportional display scaling is allowed. Use the full square emblem for the organization avatar; avoid a tight crop that removes the outer ring. Check the stool silhouette at small sizes. The circular lettering is a detail and need not remain readable at notification size.
 
-The supplied files were WebP-encoded despite their `.png` filenames. The repository copies use PNG encoding with identical decoded RGB pixels and the same embedded ICC profile.
+The avatar was supplied WebP-encoded despite its `.png` filename; the repository copy uses PNG encoding with identical decoded RGB pixels and the same embedded ICC profile. The current hero was supplied as a PNG and losslessly PNG re-encoded with identical decoded RGB pixels; its embedded C2PA metadata is omitted from the repository copy.
 
 ## Prompt archive
 
