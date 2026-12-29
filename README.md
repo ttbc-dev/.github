@@ -5,7 +5,7 @@ Organization profile and brand assets for [Tokyo Tiny Builders Club](https://git
 | Path | Purpose |
 | --- | --- |
 | [profile/README.md](profile/README.md) | Public organization profile |
-| [assets/hero.png](assets/hero.png) | Approved landscape, 1536 × 512 |
+| [assets/hero.png](assets/hero.png) | Approved landscape, 2172 × 724 |
 | [assets/avatar.png](assets/avatar.png) | Approved club emblem, 1536 × 1536 |
 | [assets/manifest.json](assets/manifest.json) | Asset dimensions, checksums, and provenance |
 | [docs/brand-guidelines.md](docs/brand-guidelines.md) | Visual and writing guidelines |
