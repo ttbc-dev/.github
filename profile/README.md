@@ -40,15 +40,17 @@ It ingests execution evidence read-only from producers like taisan into an embed
 
 [Repository](https://github.com/ttbc-dev/rui) · [Latest release](https://github.com/ttbc-dev/rui/releases/latest) · [Documentation](https://github.com/ttbc-dev/rui/blob/main/docs/usage.md)
 
-### [ruby-mcp](https://github.com/ttbc-dev/ruby-mcp)
+### [aot_mcp](https://github.com/ttbc-dev/aot_mcp)
 
 **Protocol Infrastructure**
 
-An MCP library for Ruby, designed with simplicity, explicit behavior, and native compilation compatibility in mind. It provides an explicit foundation for building MCP applications in Ruby, with a small public API, static tool registration, bounded schema validation, and a stdio MCP 2025-11-25 tools surface.
+An AOT-first MCP library for Ruby.
+
+It provides an explicit foundation for building MCP applications in Ruby, with a small public API, static tool registration, bounded schema validation, and a stdio MCP 2025-11-25 tools surface.
 
 The same Ruby source runs on CRuby and compiles to a native executable with a pinned Spinel compiler where verified, currently macOS arm64 and Linux x86-64. It does not claim compatibility with every MCP feature, every Ruby runtime, or every Spinel version.
 
-[Repository](https://github.com/ttbc-dev/ruby-mcp) · [Latest release](https://github.com/ttbc-dev/ruby-mcp/releases/latest) · [Documentation](https://github.com/ttbc-dev/ruby-mcp/blob/main/docs/api-reference.md)
+[Repository](https://github.com/ttbc-dev/aot_mcp) · [Latest release](https://github.com/ttbc-dev/aot_mcp/releases/latest) · [Documentation](https://github.com/ttbc-dev/aot_mcp/blob/main/docs/api-reference.md)
 
 ## About the club
 
